@@ -11,9 +11,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "compromised": 0,
       "error": 0
     },
-    "duration": 5454,
-    "startedAt": "2026-08-20T12:47:48.211Z",
-    "finishedAt": "2026-08-20T12:47:53.665Z",
+    "duration": 5268,
+    "startedAt": "2026-12-31T18:39:35.150Z",
+    "finishedAt": "2026-12-31T18:39:40.418Z",
     "testRunner": "Cucumber"
   },
   "scenarios": [
@@ -21,8 +21,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "Adding numbers",
       "category": "Calculations",
       "outcome": "SUCCESS",
-      "duration": 2906,
-      "startedAt": "2026-08-20T12:47:48.211Z",
+      "duration": 2753,
+      "startedAt": "2026-12-31T18:39:35.150Z",
       "source": {
         "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
         "line": 12
@@ -61,10 +61,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Before",
           "outcome": "SUCCESS",
-          "duration": 2,
+          "duration": 1,
           "children": [],
           "type": "Task",
-          "startedAt": "2026-08-20T12:47:48.215Z",
+          "startedAt": "2026-12-31T18:39:35.153Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/support/serenity.config.ts",
             "line": 6
@@ -73,15 +73,15 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Given Callie decides to use the Super Calculator",
           "outcome": "SUCCESS",
-          "duration": 455,
+          "duration": 391,
           "children": [
             {
               "name": "Callie navigates to \"/protractor-demo/\"",
               "outcome": "SUCCESS",
-              "duration": 365,
+              "duration": 340,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-08-20T12:47:48.246Z",
+              "startedAt": "2026-12-31T18:39:35.164Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                 "line": 171,
@@ -89,14 +89,14 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-navigates-to---protractor-dem-0816e359c0.png",
+                  "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-navigates-to---protractor-dem-0816e359c0.png",
                   "type": "screenshot"
                 }
               ]
             }
           ],
           "type": "Task",
-          "startedAt": "2026-08-20T12:47:48.217Z",
+          "startedAt": "2026-12-31T18:39:35.155Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
             "line": 9
@@ -105,20 +105,20 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "When she adds 19 and 23",
           "outcome": "SUCCESS",
-          "duration": 645,
+          "duration": 572,
           "children": [
             {
               "name": "Callie enters a left operand of 19",
               "outcome": "SUCCESS",
-              "duration": 158,
+              "duration": 131,
               "children": [
                 {
                   "name": "Callie enters 19 into left operand input",
                   "outcome": "SUCCESS",
-                  "duration": 75,
+                  "duration": 70,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:47:48.693Z",
+                  "startedAt": "2026-12-31T18:39:35.563Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/EnterLeftSideOperand.ts",
                     "line": 10,
@@ -126,14 +126,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-19-into-left-operand-i-e178aad1cc.png",
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-19-into-left-operand-i-613077929f.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:47:48.693Z",
+              "startedAt": "2026-12-31T18:39:35.563Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
                 "line": 22,
@@ -143,15 +143,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Callie selects the + operator",
               "outcome": "SUCCESS",
-              "duration": 124,
+              "duration": 119,
               "children": [
                 {
                   "name": "Callie selects \"+\" from operator dropdown",
                   "outcome": "SUCCESS",
-                  "duration": 52,
+                  "duration": 47,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:47:48.862Z",
+                  "startedAt": "2026-12-31T18:39:35.705Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/SelectOperator.ts",
                     "line": 9,
@@ -159,14 +159,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-selects-----from-operator-dro-c1330057c0.png",
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-selects-----from-operator-dro-bcf15369d3.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:47:48.862Z",
+              "startedAt": "2026-12-31T18:39:35.704Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
                 "line": 23,
@@ -176,15 +176,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Callie enters a right operand of 23",
               "outcome": "SUCCESS",
-              "duration": 139,
+              "duration": 123,
               "children": [
                 {
                   "name": "Callie enters 23 into right operand input",
                   "outcome": "SUCCESS",
-                  "duration": 56,
+                  "duration": 52,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:47:48.997Z",
+                  "startedAt": "2026-12-31T18:39:35.833Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/EnterRightSideOperand.ts",
                     "line": 10,
@@ -192,14 +192,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-23-into-right-operand--5795a176f2.png",
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-23-into-right-operand--ff6baf2603.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:47:48.997Z",
+              "startedAt": "2026-12-31T18:39:35.833Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
                 "line": 24,
@@ -209,15 +209,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Callie confirms calculation",
               "outcome": "SUCCESS",
-              "duration": 162,
+              "duration": 141,
               "children": [
                 {
                   "name": "Callie clicks on \"Go\" button",
                   "outcome": "SUCCESS",
-                  "duration": 79,
+                  "duration": 72,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:47:49.146Z",
+                  "startedAt": "2026-12-31T18:39:35.966Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/ConfirmCalculation.ts",
                     "line": 8,
@@ -225,14 +225,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-clicks-on--go--button-450a5e669a.png",
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-clicks-on--go--button-460f6f6e24.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:47:49.146Z",
+              "startedAt": "2026-12-31T18:39:35.966Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
                 "line": 25,
@@ -241,7 +241,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Task",
-          "startedAt": "2026-08-20T12:47:48.672Z",
+          "startedAt": "2026-12-31T18:39:35.546Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
             "line": 20
@@ -250,15 +250,15 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Then she should see that the result is 42",
           "outcome": "SUCCESS",
-          "duration": 1786,
+          "duration": 1774,
           "children": [
             {
               "name": "Callie ensures that the text of result does equal \"42\"",
               "outcome": "SUCCESS",
-              "duration": 1738,
+              "duration": 1746,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-08-20T12:47:49.324Z",
+              "startedAt": "2026-12-31T18:39:36.124Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                 "line": 135,
@@ -266,14 +266,14 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-ensures-that-the-text-of-resu-3263174fa3.png",
+                  "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-ensures-that-the-text-of-resu-029ac82227.png",
                   "type": "screenshot"
                 }
               ]
             }
           ],
           "type": "Task",
-          "startedAt": "2026-08-20T12:47:49.318Z",
+          "startedAt": "2026-12-31T18:39:36.118Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
             "line": 21
@@ -738,6 +738,235 @@ window.__SERENITY_REPORT_DATA__ = {
               }
             }
           ]
+        },
+        {
+          "outcome": "SUCCESS",
+          "run": "3653",
+          "timestamp": "2026-12-31T18:39:35.150Z",
+          "duration": 2753,
+          "activities": [
+            {
+              "name": "Before",
+              "outcome": "SUCCESS",
+              "duration": 1,
+              "children": [],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:39:35.153Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/support/serenity.config.ts",
+                "line": 6
+              }
+            },
+            {
+              "name": "Given Callie decides to use the Super Calculator",
+              "outcome": "SUCCESS",
+              "duration": 391,
+              "children": [
+                {
+                  "name": "Callie navigates to \"/protractor-demo/\"",
+                  "outcome": "SUCCESS",
+                  "duration": 340,
+                  "children": [],
+                  "type": "Interaction",
+                  "startedAt": "2026-12-31T18:39:35.164Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
+                    "line": 171,
+                    "column": 33
+                  },
+                  "artifacts": [
+                    {
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-navigates-to---protractor-dem-0816e359c0.png",
+                      "type": "screenshot"
+                    }
+                  ]
+                }
+              ],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:39:35.155Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
+                "line": 9
+              }
+            },
+            {
+              "name": "When she adds 19 and 23",
+              "outcome": "SUCCESS",
+              "duration": 572,
+              "children": [
+                {
+                  "name": "Callie enters a left operand of 19",
+                  "outcome": "SUCCESS",
+                  "duration": 131,
+                  "children": [
+                    {
+                      "name": "Callie enters 19 into left operand input",
+                      "outcome": "SUCCESS",
+                      "duration": 70,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:39:35.563Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/EnterLeftSideOperand.ts",
+                        "line": 10,
+                        "column": 35
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-19-into-left-operand-i-613077929f.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:39:35.563Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
+                    "line": 22,
+                    "column": 30
+                  }
+                },
+                {
+                  "name": "Callie selects the + operator",
+                  "outcome": "SUCCESS",
+                  "duration": 119,
+                  "children": [
+                    {
+                      "name": "Callie selects \"+\" from operator dropdown",
+                      "outcome": "SUCCESS",
+                      "duration": 47,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:39:35.705Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/SelectOperator.ts",
+                        "line": 9,
+                        "column": 35
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-selects-----from-operator-dro-bcf15369d3.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:39:35.704Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
+                    "line": 23,
+                    "column": 24
+                  }
+                },
+                {
+                  "name": "Callie enters a right operand of 23",
+                  "outcome": "SUCCESS",
+                  "duration": 123,
+                  "children": [
+                    {
+                      "name": "Callie enters 23 into right operand input",
+                      "outcome": "SUCCESS",
+                      "duration": 52,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:39:35.833Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/EnterRightSideOperand.ts",
+                        "line": 10,
+                        "column": 35
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-23-into-right-operand--ff6baf2603.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:39:35.833Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
+                    "line": 24,
+                    "column": 31
+                  }
+                },
+                {
+                  "name": "Callie confirms calculation",
+                  "outcome": "SUCCESS",
+                  "duration": 141,
+                  "children": [
+                    {
+                      "name": "Callie clicks on \"Go\" button",
+                      "outcome": "SUCCESS",
+                      "duration": 72,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:39:35.966Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/ConfirmCalculation.ts",
+                        "line": 8,
+                        "column": 15
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-clicks-on--go--button-460f6f6e24.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:39:35.966Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
+                    "line": 25,
+                    "column": 27
+                  }
+                }
+              ],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:39:35.546Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
+                "line": 20
+              }
+            },
+            {
+              "name": "Then she should see that the result is 42",
+              "outcome": "SUCCESS",
+              "duration": 1774,
+              "children": [
+                {
+                  "name": "Callie ensures that the text of result does equal \"42\"",
+                  "outcome": "SUCCESS",
+                  "duration": 1746,
+                  "children": [],
+                  "type": "Interaction",
+                  "startedAt": "2026-12-31T18:39:36.124Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
+                    "line": 135,
+                    "column": 16
+                  },
+                  "artifacts": [
+                    {
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-ensures-that-the-text-of-resu-029ac82227.png",
+                      "type": "screenshot"
+                    }
+                  ]
+                }
+              ],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:39:36.118Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
+                "line": 21
+              }
+            }
+          ]
         }
       ],
       "narrative": "<p>In order to learn how to use Serenity/JS with Cucumber and Protractor\nAs a Curious Developer\nI&#39;d like to see an example</p>\n",
@@ -770,8 +999,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "Multiplying numbers",
       "category": "Calculations",
       "outcome": "SUCCESS",
-      "duration": 2544,
-      "startedAt": "2026-08-20T12:47:51.121Z",
+      "duration": 2511,
+      "startedAt": "2026-12-31T18:39:37.907Z",
       "source": {
         "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
         "line": 24
@@ -813,7 +1042,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 0,
           "children": [],
           "type": "Task",
-          "startedAt": "2026-08-20T12:47:51.122Z",
+          "startedAt": "2026-12-31T18:39:37.908Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/support/serenity.config.ts",
             "line": 6
@@ -822,15 +1051,15 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Given Callie decides to use the Super Calculator",
           "outcome": "SUCCESS",
-          "duration": 182,
+          "duration": 185,
           "children": [
             {
               "name": "Callie navigates to \"/protractor-demo/\"",
               "outcome": "SUCCESS",
-              "duration": 129,
+              "duration": 112,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-08-20T12:47:51.124Z",
+              "startedAt": "2026-12-31T18:39:37.910Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                 "line": 171,
@@ -838,14 +1067,14 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-navigates-to---protractor-dem-0816e359c0.png",
+                  "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-navigates-to---protractor-dem-0816e359c0.png",
                   "type": "screenshot"
                 }
               ]
             }
           ],
           "type": "Task",
-          "startedAt": "2026-08-20T12:47:51.122Z",
+          "startedAt": "2026-12-31T18:39:37.908Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
             "line": 9
@@ -859,15 +1088,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Callie enters a left operand of 6",
               "outcome": "SUCCESS",
-              "duration": 125,
+              "duration": 169,
               "children": [
                 {
                   "name": "Callie enters 6 into left operand input",
                   "outcome": "SUCCESS",
-                  "duration": 72,
+                  "duration": 128,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:47:51.315Z",
+                  "startedAt": "2026-12-31T18:39:38.109Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/EnterLeftSideOperand.ts",
                     "line": 10,
@@ -875,14 +1104,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-6-into-left-operand-in-ac2b2b6541.png",
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-6-into-left-operand-in-9fead5d653.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:47:51.315Z",
+              "startedAt": "2026-12-31T18:39:38.108Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
                 "line": 30,
@@ -892,15 +1121,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Callie selects the * operator",
               "outcome": "SUCCESS",
-              "duration": 101,
+              "duration": 87,
               "children": [
                 {
                   "name": "Callie selects \"*\" from operator dropdown",
                   "outcome": "SUCCESS",
-                  "duration": 49,
+                  "duration": 45,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:47:51.451Z",
+                  "startedAt": "2026-12-31T18:39:38.287Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/SelectOperator.ts",
                     "line": 9,
@@ -908,14 +1137,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-selects-----from-operator-dro-169072d247.png",
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-selects-----from-operator-dro-5af3f54e4a.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:47:51.451Z",
+              "startedAt": "2026-12-31T18:39:38.287Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
                 "line": 31,
@@ -925,15 +1154,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Callie enters a right operand of 2",
               "outcome": "SUCCESS",
-              "duration": 116,
+              "duration": 90,
               "children": [
                 {
                   "name": "Callie enters 2 into right operand input",
                   "outcome": "SUCCESS",
-                  "duration": 54,
+                  "duration": 49,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:47:51.562Z",
+                  "startedAt": "2026-12-31T18:39:38.384Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/EnterRightSideOperand.ts",
                     "line": 10,
@@ -941,14 +1170,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-2-into-right-operand-i-22ef49fb37.png",
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-2-into-right-operand-i-885c9bc7a8.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:47:51.562Z",
+              "startedAt": "2026-12-31T18:39:38.384Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
                 "line": 32,
@@ -958,15 +1187,15 @@ window.__SERENITY_REPORT_DATA__ = {
             {
               "name": "Callie confirms calculation",
               "outcome": "SUCCESS",
-              "duration": 117,
+              "duration": 109,
               "children": [
                 {
                   "name": "Callie clicks on \"Go\" button",
                   "outcome": "SUCCESS",
-                  "duration": 76,
+                  "duration": 68,
                   "children": [],
                   "type": "Interaction",
-                  "startedAt": "2026-08-20T12:47:51.688Z",
+                  "startedAt": "2026-12-31T18:39:38.485Z",
                   "location": {
                     "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/ConfirmCalculation.ts",
                     "line": 8,
@@ -974,14 +1203,14 @@ window.__SERENITY_REPORT_DATA__ = {
                   },
                   "artifacts": [
                     {
-                      "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-clicks-on--go--button-8d9a0138e6.png",
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-clicks-on--go--button-2cfae57f20.png",
                       "type": "screenshot"
                     }
                   ]
                 }
               ],
               "type": "Task",
-              "startedAt": "2026-08-20T12:47:51.688Z",
+              "startedAt": "2026-12-31T18:39:38.485Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
                 "line": 33,
@@ -990,7 +1219,7 @@ window.__SERENITY_REPORT_DATA__ = {
             }
           ],
           "type": "Task",
-          "startedAt": "2026-08-20T12:47:51.305Z",
+          "startedAt": "2026-12-31T18:39:38.093Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
             "line": 26
@@ -999,15 +1228,15 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Then she should see that the result is 12",
           "outcome": "SUCCESS",
-          "duration": 1838,
+          "duration": 1803,
           "children": [
             {
               "name": "Callie ensures that the text of result does equal \"12\"",
               "outcome": "SUCCESS",
-              "duration": 1781,
+              "duration": 1779,
               "children": [],
               "type": "Interaction",
-              "startedAt": "2026-08-20T12:47:51.821Z",
+              "startedAt": "2026-12-31T18:39:38.608Z",
               "location": {
                 "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                 "line": 135,
@@ -1015,14 +1244,14 @@ window.__SERENITY_REPORT_DATA__ = {
               },
               "artifacts": [
                 {
-                  "path": "test-runs/3651/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-ensures-that-the-text-of-resu-4dea3d530a.png",
+                  "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-ensures-that-the-text-of-resu-41d1612183.png",
                   "type": "screenshot"
                 }
               ]
             }
           ],
           "type": "Task",
-          "startedAt": "2026-08-20T12:47:51.816Z",
+          "startedAt": "2026-12-31T18:39:38.604Z",
           "location": {
             "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
             "line": 27
@@ -1487,6 +1716,235 @@ window.__SERENITY_REPORT_DATA__ = {
               }
             }
           ]
+        },
+        {
+          "outcome": "SUCCESS",
+          "run": "3653",
+          "timestamp": "2026-12-31T18:39:35.150Z",
+          "duration": 2511,
+          "activities": [
+            {
+              "name": "Before",
+              "outcome": "SUCCESS",
+              "duration": 0,
+              "children": [],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:39:37.908Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/support/serenity.config.ts",
+                "line": 6
+              }
+            },
+            {
+              "name": "Given Callie decides to use the Super Calculator",
+              "outcome": "SUCCESS",
+              "duration": 185,
+              "children": [
+                {
+                  "name": "Callie navigates to \"/protractor-demo/\"",
+                  "outcome": "SUCCESS",
+                  "duration": 112,
+                  "children": [],
+                  "type": "Interaction",
+                  "startedAt": "2026-12-31T18:39:37.910Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
+                    "line": 171,
+                    "column": 33
+                  },
+                  "artifacts": [
+                    {
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-navigates-to---protractor-dem-0816e359c0.png",
+                      "type": "screenshot"
+                    }
+                  ]
+                }
+              ],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:39:37.908Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
+                "line": 9
+              }
+            },
+            {
+              "name": "When she multiplies 6 and 2",
+              "outcome": "SUCCESS",
+              "duration": 511,
+              "children": [
+                {
+                  "name": "Callie enters a left operand of 6",
+                  "outcome": "SUCCESS",
+                  "duration": 169,
+                  "children": [
+                    {
+                      "name": "Callie enters 6 into left operand input",
+                      "outcome": "SUCCESS",
+                      "duration": 128,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:39:38.109Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/EnterLeftSideOperand.ts",
+                        "line": 10,
+                        "column": 35
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-6-into-left-operand-in-9fead5d653.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:39:38.108Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
+                    "line": 30,
+                    "column": 30
+                  }
+                },
+                {
+                  "name": "Callie selects the * operator",
+                  "outcome": "SUCCESS",
+                  "duration": 87,
+                  "children": [
+                    {
+                      "name": "Callie selects \"*\" from operator dropdown",
+                      "outcome": "SUCCESS",
+                      "duration": 45,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:39:38.287Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/SelectOperator.ts",
+                        "line": 9,
+                        "column": 35
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-selects-----from-operator-dro-5af3f54e4a.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:39:38.287Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
+                    "line": 31,
+                    "column": 24
+                  }
+                },
+                {
+                  "name": "Callie enters a right operand of 2",
+                  "outcome": "SUCCESS",
+                  "duration": 90,
+                  "children": [
+                    {
+                      "name": "Callie enters 2 into right operand input",
+                      "outcome": "SUCCESS",
+                      "duration": 49,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:39:38.384Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/EnterRightSideOperand.ts",
+                        "line": 10,
+                        "column": 35
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-enters-2-into-right-operand-i-885c9bc7a8.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:39:38.384Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
+                    "line": 32,
+                    "column": 31
+                  }
+                },
+                {
+                  "name": "Callie confirms calculation",
+                  "outcome": "SUCCESS",
+                  "duration": 109,
+                  "children": [
+                    {
+                      "name": "Callie clicks on \"Go\" button",
+                      "outcome": "SUCCESS",
+                      "duration": 68,
+                      "children": [],
+                      "type": "Interaction",
+                      "startedAt": "2026-12-31T18:39:38.485Z",
+                      "location": {
+                        "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/test/super-calculator/ConfirmCalculation.ts",
+                        "line": 8,
+                        "column": 15
+                      },
+                      "artifacts": [
+                        {
+                          "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-clicks-on--go--button-2cfae57f20.png",
+                          "type": "screenshot"
+                        }
+                      ]
+                    }
+                  ],
+                  "type": "Task",
+                  "startedAt": "2026-12-31T18:39:38.485Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/step_definitions/super_calculator.steps.ts",
+                    "line": 33,
+                    "column": 27
+                  }
+                }
+              ],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:39:38.093Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
+                "line": 26
+              }
+            },
+            {
+              "name": "Then she should see that the result is 12",
+              "outcome": "SUCCESS",
+              "duration": 1803,
+              "children": [
+                {
+                  "name": "Callie ensures that the text of result does equal \"12\"",
+                  "outcome": "SUCCESS",
+                  "duration": 1779,
+                  "children": [],
+                  "type": "Interaction",
+                  "startedAt": "2026-12-31T18:39:38.608Z",
+                  "location": {
+                    "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
+                    "line": 135,
+                    "column": 16
+                  },
+                  "artifacts": [
+                    {
+                      "path": "test-runs/3653/serenity-js-cucumber-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-callie-ensures-that-the-text-of-resu-41d1612183.png",
+                      "type": "screenshot"
+                    }
+                  ]
+                }
+              ],
+              "type": "Task",
+              "startedAt": "2026-12-31T18:39:38.604Z",
+              "location": {
+                "path": "/__w/serenity-js-cucumber-protractor-template/serenity-js-cucumber-protractor-template/features/super_calculator/calculations.feature",
+                "line": 27
+              }
+            }
+          ]
         }
       ],
       "narrative": "<p>In order to learn how to use Serenity/JS with Cucumber and Protractor\nAs a Curious Developer\nI&#39;d like to see an example</p>\n",
@@ -1560,6 +2018,32 @@ window.__SERENITY_REPORT_DATA__ = {
       "commit": "b7dc92ea3b8c3352aaf961309274742403ab6fb9",
       "branch": "main",
       "ciJobUrl": "https://github.com/serenity-js/serenity-js-cucumber-protractor-template/actions/runs/32370567094",
+      "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-protractor-template",
+      "score": {
+        "confidence": 100,
+        "passRate": 100,
+        "consistency": 100,
+        "completeness": 100
+      }
+    },
+    {
+      "timestamp": "2026-12-31T18:39:35.150Z",
+      "duration": 5268,
+      "outcomes": {
+        "passed": 2,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 0,
+        "compromised": 0,
+        "error": 0
+      },
+      "label": "3653",
+      "slowest": 2753,
+      "fastest": 2511,
+      "average": 2632,
+      "commit": "2116d8d8273840cea089c4a6725ca16fcabcf36b",
+      "branch": "main",
+      "ciJobUrl": "https://github.com/serenity-js/serenity-js-cucumber-protractor-template/actions/runs/53018460431",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-protractor-template",
       "score": {
         "confidence": 100,
@@ -1642,7 +2126,7 @@ window.__SERENITY_REPORT_DATA__ = {
     "nodeVersion": "v24.19.0",
     "os": {
       "name": "linux",
-      "version": "6.17.0-1022-azure",
+      "version": "7.0.0-1024-azure",
       "arch": "x64"
     },
     "serenityVersion": "3.45.7",
@@ -1658,12 +2142,12 @@ window.__SERENITY_REPORT_DATA__ = {
     ],
     "ci": {
       "provider": "GitHub Actions",
-      "buildNumber": "3651",
+      "buildNumber": "3653",
       "branch": "main",
-      "commit": "b7dc92ea3b8c3352aaf961309274742403ab6fb9",
-      "commitMessage": "Merge pull request #1416 from serenity-js/docs/improve-readme-onboarding",
-      "commitAuthor": "Jan Molak",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-protractor-template/actions/runs/32370567094",
+      "commit": "2116d8d8273840cea089c4a6725ca16fcabcf36b",
+      "commitMessage": "chore(deps): declare tiny-types ^2.2.0 (#1417)",
+      "commitAuthor": "Serenity/JS Agent",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-protractor-template/actions/runs/53018460431",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-protractor-template",
       "triggeredBy": "jan-molak"
@@ -1715,6 +2199,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 "outcome": "SUCCESS",
                 "executionHistory": [
                   "SUCCESS",
+                  "SUCCESS",
                   "SUCCESS"
                 ]
               },
@@ -1722,6 +2207,7 @@ window.__SERENITY_REPORT_DATA__ = {
                 "name": "Multiplying numbers",
                 "outcome": "SUCCESS",
                 "executionHistory": [
+                  "SUCCESS",
                   "SUCCESS",
                   "SUCCESS"
                 ]
